@@ -1,6 +1,6 @@
 You can pre-load TweetYourMEP with your own favourite message, then reach out to people and ask them to quickly and easily tweet it to their MEPs from their own account. This is done by changing just two lines of code.
 
-1. After installation, use an editor to open the `config.js` file.
+1. After [installation](https://github.com/spaghetti-open-data/tweetyourmep/wiki/Installation), use an editor to open the `config.js` file.
 2. Go to line 19, and insert your pre-loaded tweet in the variable `twitter_texts`. The syntax of the line should be `twitter_texts: ["Your tweet goes here"],`
 3. Go to line 21, and insert your hashtag in the variable `twitter_hashtags`. The syntax of the line should be `twitter_hashtags: ["Your hashtag"],`
 
