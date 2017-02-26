@@ -5,3 +5,5 @@ You can pre-load TweetYourMEP with your own favourite message, then reach out to
 3. Go to line 21, and insert your hashtag in the variable `twitter_hashtags`. The syntax of the line should be `twitter_hashtags: ["Your hashtag"],`
 
 Please note that simply inserting the hashtag in the tweet's text will generate an error. 
+
+For further customization, you can change the content of the "About" page by editing the `about.ejs` file. The text starts at line 80. 
